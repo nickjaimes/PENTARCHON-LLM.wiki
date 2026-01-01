@@ -1,10 +1,5 @@
 PENTARCHON LLM
 
-<div align="center">https://img.shields.io/badge/PENTARCHON-LLM-blueviolet
-https://img.shields.io/badge/Version-1.0.0-green
-https://img.shields.io/badge/License-Apache%202.0-yellow
-https://img.shields.io/badge/Python-3.9%2B-blue
-https://img.shields.io/badge/PyTorch-2.0%2B-red
 
 Multimodal Foundation Model for AI-Native Software Development
 
